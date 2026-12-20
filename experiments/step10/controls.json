@@ -1,0 +1,50 @@
+{
+  "plans": [
+    {
+      "name": "mean",
+      "split": "ablation",
+      "n": 20,
+      "frames": 480,
+      "stride": 6,
+      "ensemble": true
+    },
+    {
+      "name": "mean_corrected",
+      "split": "ablation",
+      "n": 20,
+      "frames": 480,
+      "stride": 6,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    }
+  ],
+  "seeds": [
+    50000,
+    50001,
+    50002,
+    50003,
+    50004,
+    50005,
+    50006,
+    50007,
+    50008,
+    50009,
+    50010,
+    50011,
+    50012,
+    50013,
+    50014,
+    50015,
+    50016,
+    50017,
+    50018,
+    50019
+  ],
+  "runner": "ca2381b5887f04f142dde191e93f194bfbe52dd7fb4a796ddca5331818e42074",
+  "mean": "f2cccf1d68f3929198a2f29d9403af9d072df4b9be6194ad6efa3c52a64e96e4",
+  "stream": "0759cd7c77e7a3cefd2dac84ceb7298875ecf72c079717d53367cdf0602632f2",
+  "infer": "aa9cdef37211861cd27d53e78836851b9e07a547f73968cbac821efb8c512c56",
+  "release": "1a5e997b65e942656ede6166544440d52ea8ae815d35c4dd14a393c90eb156d9",
+  "scene": "889883bc12880bfe3d6ae54b1eca0912a946c40c500538c922fdcd85aa8185ce"
+}

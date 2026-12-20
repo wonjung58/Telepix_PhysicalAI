@@ -1,0 +1,38 @@
+{
+  "seed": 62001,
+  "plan": {
+    "name": "linear",
+    "frames": 480,
+    "stride": 6,
+    "ensemble": false
+  },
+  "xy": [
+    0.55,
+    -0.14
+  ],
+  "yaw": 0.0,
+  "metrics": {
+    "xy_mm": 1.244824164864321,
+    "tilt_deg": 0.0,
+    "depth_mm": 35.00000938773155,
+    "drift_mm": 0.0
+  },
+  "checks": {
+    "self_collision": true,
+    "grasp": true,
+    "lift": true,
+    "transfer": true,
+    "insert": true,
+    "release": true,
+    "retreat": true,
+    "center": true,
+    "axis": true,
+    "depth": true,
+    "stability": true
+  },
+  "failure": "",
+  "success": true,
+  "seconds": 4.432095599942841,
+  "sim_s": 16.0,
+  "max_z": 0.16100195050239563
+}

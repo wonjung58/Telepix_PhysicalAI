@@ -1,0 +1,38 @@
+{
+  "seed": 62002,
+  "plan": {
+    "name": "act",
+    "frames": 480,
+    "stride": 6,
+    "ensemble": false
+  },
+  "xy": [
+    0.55,
+    -0.14
+  ],
+  "yaw": 0.0,
+  "metrics": {
+    "xy_mm": 0.08889568666541407,
+    "tilt_deg": 5.3814836813663844e-05,
+    "depth_mm": 34.99997958538931,
+    "drift_mm": 0.0
+  },
+  "checks": {
+    "self_collision": true,
+    "grasp": true,
+    "lift": true,
+    "transfer": true,
+    "insert": true,
+    "release": true,
+    "retreat": true,
+    "center": true,
+    "axis": true,
+    "depth": true,
+    "stability": true
+  },
+  "failure": "",
+  "success": true,
+  "seconds": 4.742430799989961,
+  "sim_s": 16.0,
+  "max_z": 0.16149885952472687
+}

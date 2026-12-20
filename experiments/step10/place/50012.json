@@ -1,0 +1,41 @@
+{
+  "seed": 50012,
+  "plan": {
+    "name": "place",
+    "split": "ablation",
+    "n": 20,
+    "frames": 480,
+    "stride": 6,
+    "ensemble": true,
+    "place_trim": -0.0019
+  },
+  "xy": [
+    0.519086943899311,
+    -0.16964387490741312
+  ],
+  "yaw": 0.10087659932826748,
+  "metrics": {
+    "xy_mm": 0.7178660207129841,
+    "tilt_deg": 6.147763122787274e-05,
+    "depth_mm": 34.99999076125416,
+    "drift_mm": 0.0
+  },
+  "checks": {
+    "self_collision": true,
+    "grasp": true,
+    "lift": true,
+    "transfer": true,
+    "insert": true,
+    "release": true,
+    "retreat": true,
+    "center": true,
+    "axis": true,
+    "depth": true,
+    "stability": true
+  },
+  "failure": "",
+  "success": true,
+  "seconds": 6.009668599930592,
+  "sim_s": 16.0,
+  "max_z": 0.16329342126846313
+}

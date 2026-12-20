@@ -1,0 +1,42 @@
+{
+  "seed": 50013,
+  "plan": {
+    "name": "combined",
+    "split": "ablation",
+    "n": 20,
+    "frames": 480,
+    "stride": 6,
+    "ensemble": true,
+    "radial": true,
+    "place_trim": -0.0019
+  },
+  "xy": [
+    0.5751803581311375,
+    -0.16058140710988952
+  ],
+  "yaw": -0.013766705821257219,
+  "metrics": {
+    "xy_mm": 0.5643390238567986,
+    "tilt_deg": 0.0,
+    "depth_mm": 34.99998703598976,
+    "drift_mm": 0.0
+  },
+  "checks": {
+    "self_collision": true,
+    "grasp": true,
+    "lift": true,
+    "transfer": true,
+    "insert": true,
+    "release": true,
+    "retreat": true,
+    "center": true,
+    "axis": true,
+    "depth": true,
+    "stability": true
+  },
+  "failure": "",
+  "success": true,
+  "seconds": 6.216367200016975,
+  "sim_s": 16.0,
+  "max_z": 0.1619330644607544
+}

@@ -1,0 +1,71 @@
+{
+  "nominal": {
+    "n": 10,
+    "passed": 10,
+    "wilson95": [
+      0.7224598312333834,
+      1.0
+    ],
+    "failures": {},
+    "xy_median_mm": 0.49138270936237993,
+    "held_abs_y_median_mm": 0.12257037433408002,
+    "held_n": 10,
+    "unordered_pass": 0,
+    "pass_yaw_max_deg": 0.2238116723916903,
+    "pass_margin_min_mm": 0.961664592833241,
+    "pass_outside_by_over_10um": 0,
+    "pass_counts": {
+      "pass_0.5": 6,
+      "pass_1.0": 10,
+      "pass_1.5": 10,
+      "pass_2.0": 10
+    }
+  },
+  "dim": {
+    "n": 10,
+    "passed": 1,
+    "wilson95": [
+      0.01787574951572113,
+      0.4041563854975721
+    ],
+    "failures": {
+      "insert": 8,
+      "lift": 1
+    },
+    "xy_median_mm": 36.04162254189819,
+    "held_abs_y_median_mm": 5.526670695268271,
+    "held_n": 9,
+    "unordered_pass": 0,
+    "pass_yaw_max_deg": 0.15825873935710888,
+    "pass_margin_min_mm": 1.448619248317593,
+    "pass_outside_by_over_10um": 0,
+    "pass_counts": {
+      "pass_0.5": 0,
+      "pass_1.0": 1,
+      "pass_1.5": 1,
+      "pass_2.0": 1
+    }
+  },
+  "adaptive": {
+    "n": 10,
+    "passed": 10,
+    "wilson95": [
+      0.7224598312333834,
+      1.0
+    ],
+    "failures": {},
+    "xy_median_mm": 0.4477771303709709,
+    "held_abs_y_median_mm": 0.1991821489657486,
+    "held_n": 10,
+    "unordered_pass": 0,
+    "pass_yaw_max_deg": 0.17693857353223308,
+    "pass_margin_min_mm": 1.5098976844863916,
+    "pass_outside_by_over_10um": 0,
+    "pass_counts": {
+      "pass_0.5": 7,
+      "pass_1.0": 10,
+      "pass_1.5": 10,
+      "pass_2.0": 10
+    }
+  }
+}

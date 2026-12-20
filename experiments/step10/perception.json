@@ -1,0 +1,72 @@
+{
+  "gain0.8": {
+    "fixed": {
+      "total": 120,
+      "located": 0,
+      "median_mm": null,
+      "p95_mm": null
+    },
+    "relative": {
+      "total": 120,
+      "located": 120,
+      "median_mm": 0.27067724821666794,
+      "p95_mm": 0.3869772164768149
+    }
+  },
+  "gain1.2": {
+    "fixed": {
+      "total": 120,
+      "located": 60,
+      "median_mm": 0.2666498060560224,
+      "p95_mm": 0.35647280190712727
+    },
+    "relative": {
+      "total": 120,
+      "located": 120,
+      "median_mm": 0.27067724821666794,
+      "p95_mm": 0.3869772164768149
+    }
+  },
+  "mount+2mm": {
+    "fixed": {
+      "total": 120,
+      "located": 120,
+      "median_mm": 2.0175288384403,
+      "p95_mm": 2.0451811542167295
+    },
+    "relative": {
+      "total": 120,
+      "located": 120,
+      "median_mm": 2.0175288384403,
+      "p95_mm": 2.0451811542167295
+    }
+  },
+  "mount-2mm": {
+    "fixed": {
+      "total": 120,
+      "located": 120,
+      "median_mm": 2.021535446355199,
+      "p95_mm": 2.036370162369691
+    },
+    "relative": {
+      "total": 120,
+      "located": 120,
+      "median_mm": 2.021535446355199,
+      "p95_mm": 2.036370162369691
+    }
+  },
+  "original": {
+    "fixed": {
+      "total": 120,
+      "located": 120,
+      "median_mm": 0.27067724821666794,
+      "p95_mm": 0.3869772164768149
+    },
+    "relative": {
+      "total": 120,
+      "located": 120,
+      "median_mm": 0.27067724821666794,
+      "p95_mm": 0.3869772164768149
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "seed": 50004,
+  "plan": {
+    "name": "legacy",
+    "split": "ablation",
+    "n": 20,
+    "frames": 480,
+    "stride": 6,
+    "ensemble": true,
+    "trim": 0.004
+  },
+  "xy": [
+    0.5793884349803655,
+    -0.11197624231378424
+  ],
+  "yaw": -0.13436736424657428,
+  "metrics": {
+    "xy_mm": 36.17881055364356,
+    "tilt_deg": 90.00007014173532,
+    "depth_mm": -14.000038906529035,
+    "drift_mm": 0.0
+  },
+  "checks": {
+    "self_collision": true,
+    "grasp": true,
+    "lift": true,
+    "transfer": true,
+    "insert": false,
+    "release": true,
+    "retreat": true,
+    "center": false,
+    "axis": false,
+    "depth": false,
+    "stability": true
+  },
+  "failure": "insert",
+  "success": false,
+  "seconds": 5.978024499956518,
+  "sim_s": 16.0,
+  "max_z": 0.1634245663881302
+}

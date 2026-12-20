@@ -1,0 +1,38 @@
+{
+  "seed": 62004,
+  "plan": {
+    "name": "swap",
+    "frames": 480,
+    "stride": 6,
+    "ensemble": false
+  },
+  "xy": [
+    0.55,
+    -0.14
+  ],
+  "yaw": 0.0,
+  "metrics": {
+    "xy_mm": 29.30978599920981,
+    "tilt_deg": 0.0,
+    "depth_mm": -5.662441251996775e-06,
+    "drift_mm": 0.0
+  },
+  "checks": {
+    "self_collision": true,
+    "grasp": true,
+    "lift": true,
+    "transfer": true,
+    "insert": false,
+    "release": true,
+    "retreat": true,
+    "center": false,
+    "axis": true,
+    "depth": false,
+    "stability": true
+  },
+  "failure": "insert",
+  "success": false,
+  "seconds": 4.959197699907236,
+  "sim_s": 16.0,
+  "max_z": 0.16145168244838715
+}

@@ -1,0 +1,52 @@
+{
+  "baseline": {
+    "n": 100,
+    "passed": 38,
+    "wilson95": [
+      0.2909744920013438,
+      0.47790426179289663
+    ],
+    "failures": {
+      "center": 11,
+      "insert": 50,
+      "lift": 1
+    },
+    "xy_median_mm": 2.059811973329176,
+    "held_abs_y_median_mm": 1.8838696546101263,
+    "held_n": 99,
+    "unordered_pass": 0,
+    "pass_yaw_max_deg": 0.9056793167114137,
+    "pass_margin_min_mm": 0.45112037066161115,
+    "pass_outside_by_over_10um": 0,
+    "pass_counts": {
+      "pass_0.5": 0,
+      "pass_1.0": 18,
+      "pass_1.5": 38,
+      "pass_2.0": 47
+    }
+  },
+  "test": {
+    "n": 100,
+    "passed": 99,
+    "wilson95": [
+      0.9455124752390653,
+      0.9982326134344526
+    ],
+    "failures": {
+      "center": 1
+    },
+    "xy_median_mm": 0.5570989419986703,
+    "held_abs_y_median_mm": 0.22720124667839625,
+    "held_n": 100,
+    "unordered_pass": 0,
+    "pass_yaw_max_deg": 0.32385098567997517,
+    "pass_margin_min_mm": 1.3602180480957173,
+    "pass_outside_by_over_10um": 0,
+    "pass_counts": {
+      "pass_0.5": 25,
+      "pass_1.0": 99,
+      "pass_1.5": 99,
+      "pass_2.0": 100
+    }
+  }
+}

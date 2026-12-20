@@ -1,0 +1,74 @@
+{
+  "plans": [
+    {
+      "name": "pure",
+      "split": "ablation",
+      "n": 20,
+      "frames": 480,
+      "stride": 6,
+      "ensemble": true
+    },
+    {
+      "name": "legacy",
+      "split": "ablation",
+      "n": 20,
+      "frames": 480,
+      "stride": 6,
+      "ensemble": true,
+      "trim": 0.004
+    },
+    {
+      "name": "place",
+      "split": "ablation",
+      "n": 20,
+      "frames": 480,
+      "stride": 6,
+      "ensemble": true,
+      "place_trim": -0.0019
+    },
+    {
+      "name": "wrist",
+      "split": "ablation",
+      "n": 20,
+      "frames": 480,
+      "stride": 6,
+      "ensemble": true,
+      "radial": true
+    },
+    {
+      "name": "combined",
+      "split": "ablation",
+      "n": 20,
+      "frames": 480,
+      "stride": 6,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    }
+  ],
+  "seeds": [
+    50000,
+    50001,
+    50002,
+    50003,
+    50004,
+    50005,
+    50006,
+    50007,
+    50008,
+    50009,
+    50010,
+    50011,
+    50012,
+    50013,
+    50014,
+    50015,
+    50016,
+    50017,
+    50018,
+    50019
+  ],
+  "runner": "cf4c43a7b57784fa63260a44a97a3a7907e9a3dac6b5ee194b81e07a76261097",
+  "release": "1a5e997b65e942656ede6166544440d52ea8ae815d35c4dd14a393c90eb156d9",
+  "scene": "889883bc12880bfe3d6ae54b1eca0912a946c40c500538c922fdcd85aa8185ce"
+}

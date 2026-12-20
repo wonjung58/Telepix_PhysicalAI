@@ -1,0 +1,41 @@
+{
+  "seed": 50004,
+  "plan": {
+    "name": "wrist",
+    "split": "ablation",
+    "n": 20,
+    "frames": 480,
+    "stride": 6,
+    "ensemble": true,
+    "radial": true
+  },
+  "xy": [
+    0.5793884349803655,
+    -0.11197624231378424
+  ],
+  "yaw": -0.13436736424657428,
+  "metrics": {
+    "xy_mm": 1.7669738969709425,
+    "tilt_deg": 4.878477855279566e-05,
+    "depth_mm": 34.99998703597345,
+    "drift_mm": 0.0
+  },
+  "checks": {
+    "self_collision": true,
+    "grasp": true,
+    "lift": true,
+    "transfer": true,
+    "insert": true,
+    "release": true,
+    "retreat": true,
+    "center": false,
+    "axis": true,
+    "depth": true,
+    "stability": true
+  },
+  "failure": "center",
+  "success": false,
+  "seconds": 6.044107800000347,
+  "sim_s": 16.0,
+  "max_z": 0.16173657774925232
+}
