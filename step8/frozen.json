@@ -1,0 +1,10 @@
+{
+  "name": "test",
+  "split": "test",
+  "n": 100,
+  "stride": 6,
+  "ensemble": true,
+  "offset": 0,
+  "frames": 480,
+  "trim": 0.004
+}

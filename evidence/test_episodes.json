@@ -1,0 +1,4202 @@
+[
+  {
+    "seed": 40000,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5566092891747203,
+      -0.11778288141200868
+    ],
+    "yaw": -0.05923669906652859,
+    "metrics": {
+      "xy_mm": 0.6594370547566085,
+      "tilt_deg": 0.0,
+      "depth_mm": 35.000005662441254,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.950181499938481,
+    "sim_s": 16.0,
+    "max_z": 0.16167481243610382
+  },
+  {
+    "seed": 40001,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5218681868453751,
+      -0.17074105766657863
+    ],
+    "yaw": 0.06931688672305392,
+    "metrics": {
+      "xy_mm": 0.4466886910392648,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999448657036,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.3144556999905035,
+    "sim_s": 16.0,
+    "max_z": 0.16195082664489746
+  },
+  {
+    "seed": 40002,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5725614013468476,
+      -0.16610907622323073
+    ],
+    "yaw": -0.15419382506957177,
+    "metrics": {
+      "xy_mm": 0.5376776027306456,
+      "tilt_deg": 0.0,
+      "depth_mm": 35.000001937150955,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.306346600060351,
+    "sim_s": 16.0,
+    "max_z": 0.16177383065223694
+  },
+  {
+    "seed": 40003,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5719941998567254,
+      -0.14892206244029
+    ],
+    "yaw": -0.08307131975273299,
+    "metrics": {
+      "xy_mm": 0.5950256137309797,
+      "tilt_deg": 2.0543859063003255e-05,
+      "depth_mm": 34.99999076127717,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.187252699979581,
+    "sim_s": 16.0,
+    "max_z": 0.16173236072063446
+  },
+  {
+    "seed": 40004,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5337693533962217,
+      -0.10857134687759085
+    ],
+    "yaw": 0.06434630372318845,
+    "metrics": {
+      "xy_mm": 0.5198541828729036,
+      "tilt_deg": 5.9058677311439705e-05,
+      "depth_mm": 35.00001311299795,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.223638499970548,
+    "sim_s": 16.0,
+    "max_z": 0.16180779039859772
+  },
+  {
+    "seed": 40005,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5631855490996581,
+      -0.1301911204764133
+    ],
+    "yaw": -0.12284080709562391,
+    "metrics": {
+      "xy_mm": 0.6354600788703286,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99998703598976,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.492883599945344,
+    "sim_s": 16.0,
+    "max_z": 0.16171899437904358
+  },
+  {
+    "seed": 40006,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5643283367547319,
+      -0.15647516464335962
+    ],
+    "yaw": -0.07167875855033229,
+    "metrics": {
+      "xy_mm": 0.6410353266398237,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999821186066,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.441996100009419,
+    "sim_s": 16.0,
+    "max_z": 0.16183437407016754
+  },
+  {
+    "seed": 40007,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.583894797058513,
+      -0.13725772781362883
+    ],
+    "yaw": 0.0935671351547519,
+    "metrics": {
+      "xy_mm": 0.6024562541668728,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999448657036,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.28475360001903,
+    "sim_s": 16.0,
+    "max_z": 0.16194148361682892
+  },
+  {
+    "seed": 40008,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5689092806677335,
+      -0.14906892588930887
+    ],
+    "yaw": -0.19006628389574984,
+    "metrics": {
+      "xy_mm": 0.5168712970290582,
+      "tilt_deg": 0.0,
+      "depth_mm": 35.000005662441254,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.269755600020289,
+    "sim_s": 16.0,
+    "max_z": 0.16175685822963715
+  },
+  {
+    "seed": 40009,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5592788323557171,
+      -0.11108481735254318
+    ],
+    "yaw": 0.022245380524673036,
+    "metrics": {
+      "xy_mm": 0.4590588414320562,
+      "tilt_deg": 8.537736462515939e-07,
+      "depth_mm": 34.99997586011886,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.196268700063229,
+    "sim_s": 16.0,
+    "max_z": 0.1616515964269638
+  },
+  {
+    "seed": 40010,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5347045946092495,
+      -0.17446859821674698
+    ],
+    "yaw": 0.013843888681443012,
+    "metrics": {
+      "xy_mm": 0.5182407116460637,
+      "tilt_deg": 6.668185343934157e-06,
+      "depth_mm": 34.999990761279754,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.253018600051291,
+    "sim_s": 16.0,
+    "max_z": 0.16176995635032654
+  },
+  {
+    "seed": 40011,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5308611779493081,
+      -0.1630405756538041
+    ],
+    "yaw": -0.17552002981037182,
+    "metrics": {
+      "xy_mm": 0.5394980550914215,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999076128006,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.176094299997203,
+    "sim_s": 16.0,
+    "max_z": 0.1618165820837021
+  },
+  {
+    "seed": 40012,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.548540077785293,
+      -0.15784445703975875
+    ],
+    "yaw": 0.11676841107223018,
+    "metrics": {
+      "xy_mm": 0.4833722009111409,
+      "tilt_deg": 0.0,
+      "depth_mm": 35.000001937150955,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.256733300047927,
+    "sim_s": 16.0,
+    "max_z": 0.16180109977722168
+  },
+  {
+    "seed": 40013,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5254244927641188,
+      -0.1607383761626252
+    ],
+    "yaw": 0.1273938837279735,
+    "metrics": {
+      "xy_mm": 0.5316367322454137,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999076128006,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.213828600011766,
+    "sim_s": 16.0,
+    "max_z": 0.16186387836933136
+  },
+  {
+    "seed": 40014,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5661632917886884,
+      -0.10954632374635694
+    ],
+    "yaw": 0.040156034637299165,
+    "metrics": {
+      "xy_mm": 0.5901538386612833,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99998703598976,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.230976300081238,
+    "sim_s": 16.0,
+    "max_z": 0.16163313388824463
+  },
+  {
+    "seed": 40015,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5695578324665634,
+      -0.171859554343407
+    ],
+    "yaw": -0.1084540441026129,
+    "metrics": {
+      "xy_mm": 0.3819272048711988,
+      "tilt_deg": 0.0,
+      "depth_mm": 35.000001937150955,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.226404599961825,
+    "sim_s": 16.0,
+    "max_z": 0.1619327962398529
+  },
+  {
+    "seed": 40016,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5492975672709302,
+      -0.1487586987189788
+    ],
+    "yaw": -0.048734738676010414,
+    "metrics": {
+      "xy_mm": 0.5740377937908275,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.999979585409164,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.290237799985334,
+    "sim_s": 16.0,
+    "max_z": 0.16168434917926788
+  },
+  {
+    "seed": 40017,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5157030068024494,
+      -0.15551474233763177
+    ],
+    "yaw": -0.021993444899489095,
+    "metrics": {
+      "xy_mm": 0.49422855548302513,
+      "tilt_deg": 1.9784719072079928e-05,
+      "depth_mm": 34.99997586011618,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.143026300007477,
+    "sim_s": 16.0,
+    "max_z": 0.1617998331785202
+  },
+  {
+    "seed": 40018,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5196022833045981,
+      -0.16281405491753903
+    ],
+    "yaw": -0.1328096289941706,
+    "metrics": {
+      "xy_mm": 0.6639632582747028,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.999975860118866,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.1661717999959365,
+    "sim_s": 16.0,
+    "max_z": 0.16181229054927826
+  },
+  {
+    "seed": 40019,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5673552448072539,
+      -0.13884971041629016
+    ],
+    "yaw": 0.15289835064145696,
+    "metrics": {
+      "xy_mm": 0.5605438489383404,
+      "tilt_deg": 3.989051222296754e-05,
+      "depth_mm": 35.000009387720645,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.217491900082678,
+    "sim_s": 16.0,
+    "max_z": 0.16175943613052368
+  },
+  {
+    "seed": 40020,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5464306878683794,
+      -0.10877469050903701
+    ],
+    "yaw": 0.11610193038667616,
+    "metrics": {
+      "xy_mm": 0.5451903210050897,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999448657036,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.212208399898373,
+    "sim_s": 16.0,
+    "max_z": 0.1617254763841629
+  },
+  {
+    "seed": 40021,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.533854499830506,
+      -0.16095025246716332
+    ],
+    "yaw": -0.12820447863436973,
+    "metrics": {
+      "xy_mm": 0.5797236570888227,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99998331069946,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.199387900065631,
+    "sim_s": 16.0,
+    "max_z": 0.16177961230278015
+  },
+  {
+    "seed": 40022,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5456759442693474,
+      -0.12498676465654901
+    ],
+    "yaw": 0.17714512559406187,
+    "metrics": {
+      "xy_mm": 0.5346843361814649,
+      "tilt_deg": 4.788749330671094e-05,
+      "depth_mm": 35.00000566242554,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.15628660004586,
+    "sim_s": 16.0,
+    "max_z": 0.16186699271202087
+  },
+  {
+    "seed": 40023,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5827320836243317,
+      -0.14846260269663575
+    ],
+    "yaw": -0.12567622038664578,
+    "metrics": {
+      "xy_mm": 0.5271339766782127,
+      "tilt_deg": 5.060364729271697e-05,
+      "depth_mm": 35.00000193713341,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.328956300043501,
+    "sim_s": 16.0,
+    "max_z": 0.1617605835199356
+  },
+  {
+    "seed": 40024,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5366947148151446,
+      -0.11713443807562883
+    ],
+    "yaw": 0.006982201438296032,
+    "metrics": {
+      "xy_mm": 0.796440010151239,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99998331069946,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.210496800020337,
+    "sim_s": 16.0,
+    "max_z": 0.16174569725990295
+  },
+  {
+    "seed": 40025,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5560846981366568,
+      -0.14829023617549814
+    ],
+    "yaw": -0.03505576116977446,
+    "metrics": {
+      "xy_mm": 0.5800557035758818,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99997213482857,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.318552500102669,
+    "sim_s": 16.0,
+    "max_z": 0.16170819103717804
+  },
+  {
+    "seed": 40026,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5383078501287114,
+      -0.11477515013776105
+    ],
+    "yaw": -0.14659947739503287,
+    "metrics": {
+      "xy_mm": 0.5373911096638908,
+      "tilt_deg": 2.045496267426006e-05,
+      "depth_mm": 34.999975860116,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.201920000021346,
+    "sim_s": 16.0,
+    "max_z": 0.1618342250585556
+  },
+  {
+    "seed": 40027,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5593078404545209,
+      -0.11313000325525521
+    ],
+    "yaw": 0.14601116625081884,
+    "metrics": {
+      "xy_mm": 0.5443680921652592,
+      "tilt_deg": 4.458464511740689e-05,
+      "depth_mm": 35.00001311300823,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.209803499979898,
+    "sim_s": 16.0,
+    "max_z": 0.16176070272922516
+  },
+  {
+    "seed": 40028,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5768638247156463,
+      -0.17121132683785728
+    ],
+    "yaw": 0.11652059898990691,
+    "metrics": {
+      "xy_mm": 0.5813505406311953,
+      "tilt_deg": 1.129436371961277e-05,
+      "depth_mm": 35.00000193715008,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.1416634999914095,
+    "sim_s": 16.0,
+    "max_z": 0.16219130158424377
+  },
+  {
+    "seed": 40029,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5455731422989782,
+      -0.17289917919649384
+    ],
+    "yaw": -0.1051699897434245,
+    "metrics": {
+      "xy_mm": 0.5757368812140492,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99998703598976,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.203121599974111,
+    "sim_s": 16.0,
+    "max_z": 0.16180066764354706
+  },
+  {
+    "seed": 40030,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5581223574641023,
+      -0.12760835398432105
+    ],
+    "yaw": -0.07391795680353339,
+    "metrics": {
+      "xy_mm": 0.5988899782747329,
+      "tilt_deg": 4.3792845923710735e-05,
+      "depth_mm": 35.000005662428116,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.29643380001653,
+    "sim_s": 16.0,
+    "max_z": 0.16166952252388
+  },
+  {
+    "seed": 40031,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5703160863466255,
+      -0.12003115618463307
+    ],
+    "yaw": 0.1232171588512172,
+    "metrics": {
+      "xy_mm": 0.6350363256638447,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.999979585409164,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.235937400022522,
+    "sim_s": 16.0,
+    "max_z": 0.1618196815252304
+  },
+  {
+    "seed": 40032,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5315594641957906,
+      -0.1547188697871397
+    ],
+    "yaw": 0.0758852777330673,
+    "metrics": {
+      "xy_mm": 0.5246505631164714,
+      "tilt_deg": 5.777972681464339e-05,
+      "depth_mm": 34.99999448654748,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.294876900035888,
+    "sim_s": 16.0,
+    "max_z": 0.16182824969291687
+  },
+  {
+    "seed": 40033,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5642206386626785,
+      -0.17060666156036566
+    ],
+    "yaw": 0.1783401507097499,
+    "metrics": {
+      "xy_mm": 0.6323631766523172,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.999979585409164,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.169260099995881,
+    "sim_s": 16.0,
+    "max_z": 0.16208595037460327
+  },
+  {
+    "seed": 40034,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5450719706406024,
+      -0.14275849480729003
+    ],
+    "yaw": -0.06742016790652228,
+    "metrics": {
+      "xy_mm": 0.4965345922530617,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999821186066,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.271429100073874,
+    "sim_s": 16.0,
+    "max_z": 0.16175012290477753
+  },
+  {
+    "seed": 40035,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5567742886614572,
+      -0.1273172244681383
+    ],
+    "yaw": -0.05027230996659257,
+    "metrics": {
+      "xy_mm": 0.42115860714521064,
+      "tilt_deg": 0.0,
+      "depth_mm": 35.00002056360245,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.28313670004718,
+    "sim_s": 16.0,
+    "max_z": 0.16168545186519623
+  },
+  {
+    "seed": 40036,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5618663968821457,
+      -0.11039647540158389
+    ],
+    "yaw": -0.061832930645345036,
+    "metrics": {
+      "xy_mm": 0.4543701213929748,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.999979585409164,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.261622399906628,
+    "sim_s": 16.0,
+    "max_z": 0.1616964340209961
+  },
+  {
+    "seed": 40037,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5162652101371887,
+      -0.16449392348711125
+    ],
+    "yaw": 0.04863686701587122,
+    "metrics": {
+      "xy_mm": 0.593954895974148,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999821186066,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.28729290002957,
+    "sim_s": 16.0,
+    "max_z": 0.1619454026222229
+  },
+  {
+    "seed": 40038,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5700731635738265,
+      -0.10717911489306282
+    ],
+    "yaw": 0.1518985035429818,
+    "metrics": {
+      "xy_mm": 0.5537253130196342,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99997213482857,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.211982800043188,
+    "sim_s": 16.0,
+    "max_z": 0.1617133915424347
+  },
+  {
+    "seed": 40039,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5662254050247717,
+      -0.16120078457036835
+    ],
+    "yaw": 0.14679650282600232,
+    "metrics": {
+      "xy_mm": 0.4453903370136078,
+      "tilt_deg": 3.4564654642804385e-05,
+      "depth_mm": 34.99999821185247,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.275679699960165,
+    "sim_s": 16.0,
+    "max_z": 0.16217301785945892
+  },
+  {
+    "seed": 40040,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5704999408537221,
+      -0.12228181634448343
+    ],
+    "yaw": -0.15328677411250827,
+    "metrics": {
+      "xy_mm": 0.4143409720578046,
+      "tilt_deg": 2.3629641349369947e-05,
+      "depth_mm": 34.999975860115036,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.225731799961068,
+    "sim_s": 16.0,
+    "max_z": 0.1617569923400879
+  },
+  {
+    "seed": 40041,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5610220323884505,
+      -0.14155113855991774
+    ],
+    "yaw": 0.041856511446545674,
+    "metrics": {
+      "xy_mm": 0.6927498213887122,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999821186066,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.179968100041151,
+    "sim_s": 16.0,
+    "max_z": 0.16169880330562592
+  },
+  {
+    "seed": 40042,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5810770408689293,
+      -0.17009692902481813
+    ],
+    "yaw": -0.012751362371284408,
+    "metrics": {
+      "xy_mm": 0.4887487681652219,
+      "tilt_deg": 5.0855104460534596e-05,
+      "depth_mm": 35.00002056358472,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.2627291000681,
+    "sim_s": 16.0,
+    "max_z": 0.1622636765241623
+  },
+  {
+    "seed": 40043,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.563455522877183,
+      -0.12629841421102417
+    ],
+    "yaw": 0.19735677894455722,
+    "metrics": {
+      "xy_mm": 0.5333293585801013,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99998331069946,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.232893700012937,
+    "sim_s": 16.0,
+    "max_z": 0.1617264449596405
+  },
+  {
+    "seed": 40044,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5690232537509157,
+      -0.13866097583613912
+    ],
+    "yaw": -0.14812701585659593,
+    "metrics": {
+      "xy_mm": 0.5378021328033586,
+      "tilt_deg": 2.699869328381916e-06,
+      "depth_mm": 35.000001937150905,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.404027000069618,
+    "sim_s": 16.0,
+    "max_z": 0.16174650192260742
+  },
+  {
+    "seed": 40045,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5202067583855458,
+      -0.1139948914115757
+    ],
+    "yaw": -0.12032242928601021,
+    "metrics": {
+      "xy_mm": 0.475322524547999,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99998703598976,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.256212900043465,
+    "sim_s": 16.0,
+    "max_z": 0.16193245351314545
+  },
+  {
+    "seed": 40046,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5320386979193618,
+      -0.10515111107634362
+    ],
+    "yaw": -0.015744493089560885,
+    "metrics": {
+      "xy_mm": 0.37774599057885,
+      "tilt_deg": 2.8457698550067317e-05,
+      "depth_mm": 34.99999821185511,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.275219699949957,
+    "sim_s": 16.0,
+    "max_z": 0.16185514628887177
+  },
+  {
+    "seed": 40047,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5290134031477004,
+      -0.12372486063809102
+    ],
+    "yaw": 0.06219206840137359,
+    "metrics": {
+      "xy_mm": 0.4217265874744139,
+      "tilt_deg": 1.0663629423853027e-05,
+      "depth_mm": 34.999994486569584,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.406299000023864,
+    "sim_s": 16.0,
+    "max_z": 0.16193994879722595
+  },
+  {
+    "seed": 40048,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5230426050350823,
+      -0.13166182689972827
+    ],
+    "yaw": 0.0015463383408267917,
+    "metrics": {
+      "xy_mm": 0.5562657623416698,
+      "tilt_deg": 2.247550002225511e-05,
+      "depth_mm": 34.99997213482511,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.298746800050139,
+    "sim_s": 16.0,
+    "max_z": 0.161852166056633
+  },
+  {
+    "seed": 40049,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5344082891492878,
+      -0.14281957751725127
+    ],
+    "yaw": -0.1008473035920404,
+    "metrics": {
+      "xy_mm": 0.5803392370583763,
+      "tilt_deg": 1.893761558392725e-05,
+      "depth_mm": 34.99996468424552,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.29362640006002,
+    "sim_s": 16.0,
+    "max_z": 0.16181281208992004
+  },
+  {
+    "seed": 40050,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5839913004789485,
+      -0.10935790378801767
+    ],
+    "yaw": 0.1797125742630618,
+    "metrics": {
+      "xy_mm": 0.6067128156916548,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999821186066,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.315723899984732,
+    "sim_s": 16.0,
+    "max_z": 0.16194628179073334
+  },
+  {
+    "seed": 40051,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5678985292382455,
+      -0.13209986953780015
+    ],
+    "yaw": 0.08651961285891346,
+    "metrics": {
+      "xy_mm": 0.6467993476230557,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.999975860118866,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.414774699951522,
+    "sim_s": 16.0,
+    "max_z": 0.16179810464382172
+  },
+  {
+    "seed": 40052,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5324078099255247,
+      -0.14384708435595916
+    ],
+    "yaw": 0.002096384942987972,
+    "metrics": {
+      "xy_mm": 0.6649836957940038,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.999975860118866,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.513217699946836,
+    "sim_s": 16.0,
+    "max_z": 0.16183552145957947
+  },
+  {
+    "seed": 40053,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5357346123787505,
+      -0.12403338385993773
+    ],
+    "yaw": 0.00863708434832175,
+    "metrics": {
+      "xy_mm": 0.22165495335627602,
+      "tilt_deg": 1.4337297576862813e-05,
+      "depth_mm": 34.99999821185925,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.525538499932736,
+    "sim_s": 16.0,
+    "max_z": 0.16184112429618835
+  },
+  {
+    "seed": 40054,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5293371212137589,
+      -0.17404823926457927
+    ],
+    "yaw": -0.06452284432108685,
+    "metrics": {
+      "xy_mm": 0.5929138274757851,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999448657036,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.294769399915822,
+    "sim_s": 16.0,
+    "max_z": 0.16178280115127563
+  },
+  {
+    "seed": 40055,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5753386092602052,
+      -0.1491128102831632
+    ],
+    "yaw": 0.16319016695573313,
+    "metrics": {
+      "xy_mm": 0.6043831702517717,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99998703598976,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.225414399988949,
+    "sim_s": 16.0,
+    "max_z": 0.1619880497455597
+  },
+  {
+    "seed": 40056,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5475142279807534,
+      -0.15353959551461233
+    ],
+    "yaw": -0.025834020090239995,
+    "metrics": {
+      "xy_mm": 0.5806180616513438,
+      "tilt_deg": 5.130462166658104e-05,
+      "depth_mm": 34.99999076126202,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.2864702000515535,
+    "sim_s": 16.0,
+    "max_z": 0.1618528962135315
+  },
+  {
+    "seed": 40057,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5758390209878547,
+      -0.15132424823071886
+    ],
+    "yaw": 0.034326355862417,
+    "metrics": {
+      "xy_mm": 0.8124702263659279,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999448657036,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.254086500033736,
+    "sim_s": 16.0,
+    "max_z": 0.1618296205997467
+  },
+  {
+    "seed": 40058,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5616351290235275,
+      -0.12523476028120534
+    ],
+    "yaw": 0.04883406893708914,
+    "metrics": {
+      "xy_mm": 0.5896296213322779,
+      "tilt_deg": 5.335231447113581e-05,
+      "depth_mm": 34.99998331067995,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.188229899969883,
+    "sim_s": 16.0,
+    "max_z": 0.1616879105567932
+  },
+  {
+    "seed": 40059,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.525417220894083,
+      -0.16402225974459403
+    ],
+    "yaw": -0.013323958321331097,
+    "metrics": {
+      "xy_mm": 0.5184629916676999,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999821186066,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.1563603999093175,
+    "sim_s": 16.0,
+    "max_z": 0.16192063689231873
+  },
+  {
+    "seed": 40060,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.518617961664349,
+      -0.1492756870117331
+    ],
+    "yaw": -0.1296512247445513,
+    "metrics": {
+      "xy_mm": 0.6704911383755384,
+      "tilt_deg": 3.055746408657376e-05,
+      "depth_mm": 35.00000193714456,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.2722545000724494,
+    "sim_s": 16.0,
+    "max_z": 0.16180597245693207
+  },
+  {
+    "seed": 40061,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5323416700635172,
+      -0.15052023174780718
+    ],
+    "yaw": 0.17336483160228988,
+    "metrics": {
+      "xy_mm": 0.4856640773822386,
+      "tilt_deg": 5.719008998895413e-05,
+      "depth_mm": 34.99999076125764,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.211808099993505,
+    "sim_s": 16.0,
+    "max_z": 0.16186612844467163
+  },
+  {
+    "seed": 40062,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.56499534407699,
+      -0.12280410554107965
+    ],
+    "yaw": 0.10529499577253992,
+    "metrics": {
+      "xy_mm": 0.3831024541602636,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999076128006,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.257386800018139,
+    "sim_s": 16.0,
+    "max_z": 0.161668062210083
+  },
+  {
+    "seed": 40063,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.566283414932287,
+      -0.13784386434453236
+    ],
+    "yaw": -0.17792220932039793,
+    "metrics": {
+      "xy_mm": 0.5469130430302063,
+      "tilt_deg": 4.772739776041194e-05,
+      "depth_mm": 35.000001937135345,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.252075199969113,
+    "sim_s": 16.0,
+    "max_z": 0.16173329949378967
+  },
+  {
+    "seed": 40064,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5577016229370046,
+      -0.10533193971931394
+    ],
+    "yaw": -0.04526189984673806,
+    "metrics": {
+      "xy_mm": 0.5408162728817403,
+      "tilt_deg": 4.734403895981925e-05,
+      "depth_mm": 34.999994486554996,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.237226100056432,
+    "sim_s": 16.0,
+    "max_z": 0.16155652701854706
+  },
+  {
+    "seed": 40065,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5771395034768961,
+      -0.11949271414403631
+    ],
+    "yaw": 0.07359221423465984,
+    "metrics": {
+      "xy_mm": 0.3778225426158624,
+      "tilt_deg": 1.841065422929595e-05,
+      "depth_mm": 34.99999821185833,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.224931100034155,
+    "sim_s": 16.0,
+    "max_z": 0.16191498935222626
+  },
+  {
+    "seed": 40066,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.576212403999239,
+      -0.16613550868055257
+    ],
+    "yaw": -0.15632479821898687,
+    "metrics": {
+      "xy_mm": 0.40402201399633236,
+      "tilt_deg": 5.3318147119265075e-06,
+      "depth_mm": 34.99998703598957,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.297606799984351,
+    "sim_s": 16.0,
+    "max_z": 0.16174624860286713
+  },
+  {
+    "seed": 40067,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5776301173800034,
+      -0.17198911266806285
+    ],
+    "yaw": 0.0326604177056497,
+    "metrics": {
+      "xy_mm": 0.5786178982709458,
+      "tilt_deg": 4.416576931124816e-05,
+      "depth_mm": 34.99999076126669,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.2703615999780595,
+    "sim_s": 16.0,
+    "max_z": 0.1620948314666748
+  },
+  {
+    "seed": 40068,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.565231914798203,
+      -0.1555656944353838
+    ],
+    "yaw": -0.04366424849684983,
+    "metrics": {
+      "xy_mm": 0.43022775932039575,
+      "tilt_deg": 1.599544413577957e-05,
+      "depth_mm": 34.9999944865686,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.298329300014302,
+    "sim_s": 16.0,
+    "max_z": 0.16185106337070465
+  },
+  {
+    "seed": 40069,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5657231410510364,
+      -0.1326128661421911
+    ],
+    "yaw": 0.1500166717195484,
+    "metrics": {
+      "xy_mm": 0.6957949725099528,
+      "tilt_deg": 1.5032236230862699e-05,
+      "depth_mm": 34.99999076127851,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.252543700044043,
+    "sim_s": 16.0,
+    "max_z": 0.16182182729244232
+  },
+  {
+    "seed": 40070,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.54038476556887,
+      -0.16374645917414268
+    ],
+    "yaw": 0.12435854908892957,
+    "metrics": {
+      "xy_mm": 0.4917442572123661,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999448657036,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.284821299952455,
+    "sim_s": 16.0,
+    "max_z": 0.1618429720401764
+  },
+  {
+    "seed": 40071,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.583099352109656,
+      -0.10698308042856966
+    ],
+    "yaw": -0.0681928855838077,
+    "metrics": {
+      "xy_mm": 0.5768232563304244,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99998703598976,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.347566799959168,
+    "sim_s": 16.0,
+    "max_z": 0.161671981215477
+  },
+  {
+    "seed": 40072,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5679640751751674,
+      -0.14333808418230715
+    ],
+    "yaw": -0.06699106920525094,
+    "metrics": {
+      "xy_mm": 0.5091453393291103,
+      "tilt_deg": 1.7032730748045993e-05,
+      "depth_mm": 34.99999076127807,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.2914282999699935,
+    "sim_s": 16.0,
+    "max_z": 0.16178300976753235
+  },
+  {
+    "seed": 40073,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5670709176929504,
+      -0.13180530387901054
+    ],
+    "yaw": -0.028740040596216432,
+    "metrics": {
+      "xy_mm": 0.5177868390298827,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99998331069946,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.327172199962661,
+    "sim_s": 16.0,
+    "max_z": 0.16181014478206635
+  },
+  {
+    "seed": 40074,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5489733810232302,
+      -0.1139112362313769
+    ],
+    "yaw": 0.18605526184356358,
+    "metrics": {
+      "xy_mm": 0.5732403995550346,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99996840953827,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.160369299934246,
+    "sim_s": 16.0,
+    "max_z": 0.16176804900169373
+  },
+  {
+    "seed": 40075,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5676509437722642,
+      -0.15268080773903744
+    ],
+    "yaw": 0.12329385732228126,
+    "metrics": {
+      "xy_mm": 0.5096783221839146,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999076128006,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.259680399904028,
+    "sim_s": 16.0,
+    "max_z": 0.16198158264160156
+  },
+  {
+    "seed": 40076,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5515823502339822,
+      -0.1634878687727394
+    ],
+    "yaw": -0.04489339542353771,
+    "metrics": {
+      "xy_mm": 0.6211234450641538,
+      "tilt_deg": 4.717437415981413e-05,
+      "depth_mm": 35.000005662426005,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.257724700029939,
+    "sim_s": 16.0,
+    "max_z": 0.1618076115846634
+  },
+  {
+    "seed": 40077,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5182253802436472,
+      -0.1668312921557921
+    ],
+    "yaw": -0.04961439954342986,
+    "metrics": {
+      "xy_mm": 0.6471011579250474,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999448657036,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.224538299953565,
+    "sim_s": 16.0,
+    "max_z": 0.16182276606559753
+  },
+  {
+    "seed": 40078,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5530502841653643,
+      -0.14097405976848246
+    ],
+    "yaw": -0.18585094878542763,
+    "metrics": {
+      "xy_mm": 0.5579321216556706,
+      "tilt_deg": 0.0,
+      "depth_mm": 35.00000938773155,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.304792299983092,
+    "sim_s": 16.0,
+    "max_z": 0.16175849735736847
+  },
+  {
+    "seed": 40079,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5375732796527526,
+      -0.11203905772198952
+    ],
+    "yaw": 0.1921012258364524,
+    "metrics": {
+      "xy_mm": 0.5757328246888855,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999448657036,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.254161900025792,
+    "sim_s": 16.0,
+    "max_z": 0.16176731884479523
+  },
+  {
+    "seed": 40080,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.525235733589718,
+      -0.12205820085796285
+    ],
+    "yaw": 0.015648322731540626,
+    "metrics": {
+      "xy_mm": 0.6968572049620052,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999448657036,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.217872199951671,
+    "sim_s": 16.0,
+    "max_z": 0.16189153492450714
+  },
+  {
+    "seed": 40081,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5562795730713309,
+      -0.1370055759933153
+    ],
+    "yaw": -0.04812355145996902,
+    "metrics": {
+      "xy_mm": 0.5875930440610833,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99997213482857,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.25253589998465,
+    "sim_s": 16.0,
+    "max_z": 0.16171516478061676
+  },
+  {
+    "seed": 40082,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.546293516095928,
+      -0.16011331282869642
+    ],
+    "yaw": 0.19768884386092117,
+    "metrics": {
+      "xy_mm": 0.5859563919243663,
+      "tilt_deg": 1.698988104306101e-05,
+      "depth_mm": 34.99998331069749,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.269880599924363,
+    "sim_s": 16.0,
+    "max_z": 0.16178980469703674
+  },
+  {
+    "seed": 40083,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5533732161150187,
+      -0.10797993492373432
+    ],
+    "yaw": 0.07990473325145869,
+    "metrics": {
+      "xy_mm": 0.6636756969587415,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999076128006,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.129919399973005,
+    "sim_s": 16.0,
+    "max_z": 0.16168028116226196
+  },
+  {
+    "seed": 40084,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5397152338492021,
+      -0.1561525986969162
+    ],
+    "yaw": -0.10874939823815373,
+    "metrics": {
+      "xy_mm": 0.5623868755589881,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999076128006,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.237160099903122,
+    "sim_s": 16.0,
+    "max_z": 0.16179639101028442
+  },
+  {
+    "seed": 40085,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5307832797940412,
+      -0.1515184852292316
+    ],
+    "yaw": 0.11767722640488187,
+    "metrics": {
+      "xy_mm": 0.644463539321145,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999821186066,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.275481999968179,
+    "sim_s": 16.0,
+    "max_z": 0.16183796525001526
+  },
+  {
+    "seed": 40086,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5834696477995535,
+      -0.14293070020044923
+    ],
+    "yaw": -0.12335929264820047,
+    "metrics": {
+      "xy_mm": 1.9964946713698684,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999821186066,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": false,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "center",
+    "success": false,
+    "seconds": 6.25138439994771,
+    "sim_s": 16.0,
+    "max_z": 0.16178975999355316
+  },
+  {
+    "seed": 40087,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5747500698360942,
+      -0.12195951194664248
+    ],
+    "yaw": 0.017235802086230517,
+    "metrics": {
+      "xy_mm": 0.4786785344494084,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99998703598976,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.413275299943052,
+    "sim_s": 16.0,
+    "max_z": 0.1617901772260666
+  },
+  {
+    "seed": 40088,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5214993655430544,
+      -0.1313304842537813
+    ],
+    "yaw": 0.11608108430409009,
+    "metrics": {
+      "xy_mm": 0.5616935697389948,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999076128006,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.1698940000496805,
+    "sim_s": 16.0,
+    "max_z": 0.1618623286485672
+  },
+  {
+    "seed": 40089,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.535198921118417,
+      -0.1546272809616075
+    ],
+    "yaw": 0.0021990849428371873,
+    "metrics": {
+      "xy_mm": 0.5474937951179094,
+      "tilt_deg": 5.150314775471461e-05,
+      "depth_mm": 35.000009387713376,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.247590199927799,
+    "sim_s": 16.0,
+    "max_z": 0.16183273494243622
+  },
+  {
+    "seed": 40090,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5664183517809446,
+      -0.1674975082172649
+    ],
+    "yaw": 0.008001192890222109,
+    "metrics": {
+      "xy_mm": 0.4853032565086075,
+      "tilt_deg": 3.789447182501062e-05,
+      "depth_mm": 34.99998331068962,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.258774799993262,
+    "sim_s": 16.0,
+    "max_z": 0.1620810478925705
+  },
+  {
+    "seed": 40091,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5720843602411878,
+      -0.12359199306977628
+    ],
+    "yaw": -0.062072447792086954,
+    "metrics": {
+      "xy_mm": 0.6660014264389877,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999821186066,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.501403599977493,
+    "sim_s": 16.0,
+    "max_z": 0.16169048845767975
+  },
+  {
+    "seed": 40092,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.583187734493404,
+      -0.15794409502843182
+    ],
+    "yaw": -0.048133524692166196,
+    "metrics": {
+      "xy_mm": 0.555141602125129,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.999979585409164,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.244407499907538,
+    "sim_s": 16.0,
+    "max_z": 0.1618889421224594
+  },
+  {
+    "seed": 40093,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5189268534474981,
+      -0.13448569444225292
+    ],
+    "yaw": -0.18329902519184707,
+    "metrics": {
+      "xy_mm": 0.6499482085532221,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.999979585409164,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.315435399999842,
+    "sim_s": 16.0,
+    "max_z": 0.16185644268989563
+  },
+  {
+    "seed": 40094,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5350529110490614,
+      -0.15128221259544689
+    ],
+    "yaw": -0.16258203436322868,
+    "metrics": {
+      "xy_mm": 0.5259097828641695,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99996840953827,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.18272539996542,
+    "sim_s": 16.0,
+    "max_z": 0.16173896193504333
+  },
+  {
+    "seed": 40095,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5571574055409515,
+      -0.16820365460224823
+    ],
+    "yaw": -0.08145554235840496,
+    "metrics": {
+      "xy_mm": 0.561528017032667,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99999076128006,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.294902800000273,
+    "sim_s": 16.0,
+    "max_z": 0.1617337316274643
+  },
+  {
+    "seed": 40096,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5187573623719611,
+      -0.1579340638235363
+    ],
+    "yaw": -0.10541976075296065,
+    "metrics": {
+      "xy_mm": 0.6059171522949853,
+      "tilt_deg": 1.0966921055636708e-05,
+      "depth_mm": 35.00002056360162,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.248842800036073,
+    "sim_s": 16.0,
+    "max_z": 0.16186122596263885
+  },
+  {
+    "seed": 40097,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5467734846985867,
+      -0.15751896843495145
+    ],
+    "yaw": 0.12943588683998714,
+    "metrics": {
+      "xy_mm": 0.6464741898110345,
+      "tilt_deg": 0.0,
+      "depth_mm": 34.99998331069946,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.326661400031298,
+    "sim_s": 16.0,
+    "max_z": 0.16184046864509583
+  },
+  {
+    "seed": 40098,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.5611789939168451,
+      -0.11443753372435785
+    ],
+    "yaw": -0.1454943428523326,
+    "metrics": {
+      "xy_mm": 0.46064540836128975,
+      "tilt_deg": 4.3079628036694955e-05,
+      "depth_mm": 34.99999076126734,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.358495300053619,
+    "sim_s": 16.0,
+    "max_z": 0.16174516081809998
+  },
+  {
+    "seed": 40099,
+    "plan": {
+      "name": "test",
+      "split": "test",
+      "stride": 6,
+      "n": 100,
+      "frames": 480,
+      "ensemble": true,
+      "radial": true,
+      "place_trim": -0.0019
+    },
+    "xy": [
+      0.554281432836971,
+      -0.135013971686631
+    ],
+    "yaw": 0.018650418388049456,
+    "metrics": {
+      "xy_mm": 0.454124369263355,
+      "tilt_deg": 2.2099382890764463e-05,
+      "depth_mm": 34.99998703598642,
+      "drift_mm": 0.0
+    },
+    "checks": {
+      "self_collision": true,
+      "grasp": true,
+      "lift": true,
+      "transfer": true,
+      "insert": true,
+      "release": true,
+      "retreat": true,
+      "center": true,
+      "axis": true,
+      "depth": true,
+      "stability": true
+    },
+    "failure": "",
+    "success": true,
+    "seconds": 6.353225899976678,
+    "sim_s": 16.0,
+    "max_z": 0.1616629958152771
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "name": "baseline",
+    "split": "test",
+    "n": 100,
+    "stride": 6,
+    "ensemble": true,
+    "offset": 0,
+    "frames": 480,
+    "trim": 0.004
+  },
+  "test": {
+    "name": "test",
+    "split": "test",
+    "stride": 6,
+    "n": 100,
+    "frames": 480,
+    "ensemble": true,
+    "radial": true,
+    "place_trim": -0.0019
+  }
+}

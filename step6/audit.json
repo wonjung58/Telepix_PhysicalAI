@@ -1,0 +1,11 @@
+{
+  "train": 100,
+  "validation": 20,
+  "test_used": 0,
+  "frames": 46200,
+  "images_compared": 720,
+  "max_time_error_s": 4.4504801444134046e-07,
+  "max_fk_pad_mm": 0.25396236009571244,
+  "max_xy_mm": 0.6371777678654913,
+  "min_depth_mm": 34.99995350837437
+}

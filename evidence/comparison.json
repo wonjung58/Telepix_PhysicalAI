@@ -1,0 +1,27 @@
+{
+  "gained": 61,
+  "lost": 0,
+  "unchanged": 39,
+  "baseline": {
+    "rate": 0.38,
+    "wilson95": [
+      0.2909744920013438,
+      0.47790426179289663
+    ],
+    "median_grasp_abs_y_mm": 1.8838696546101263,
+    "p95_grasp_abs_y_mm": 6.54337588555238,
+    "median_final_xy_mm": 2.059811973329176,
+    "fell": 1
+  },
+  "test": {
+    "rate": 0.99,
+    "wilson95": [
+      0.9455124752390653,
+      0.9982326134344526
+    ],
+    "median_grasp_abs_y_mm": 0.22720124667839625,
+    "p95_grasp_abs_y_mm": 0.3899568313380203,
+    "median_final_xy_mm": 0.5570989419986703,
+    "fell": 0
+  }
+}

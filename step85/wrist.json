@@ -1,0 +1,30 @@
+{
+  "n": 20,
+  "passed": 18,
+  "settled": 18,
+  "failures": {
+    "insert": 1,
+    "center": 1
+  },
+  "stage_counts": {
+    "grasp": 20,
+    "lift": 20,
+    "transfer": 20,
+    "insert": 19,
+    "release": 20,
+    "retreat": 20
+  },
+  "wall_s": 128.05451679998077,
+  "all": {
+    "xy_mm": 2.603284108395798,
+    "tilt_deg": 4.500006328357599,
+    "depth_mm": 32.549991502376386,
+    "drift_mm": 0.0
+  },
+  "success": {
+    "xy_mm": 0.7824215992715515,
+    "tilt_deg": 6.808193720015035e-06,
+    "depth_mm": 34.99999179608165,
+    "drift_mm": 0.0
+  }
+}
