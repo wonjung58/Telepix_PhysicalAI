@@ -1,15 +1,14 @@
 ﻿# A0912와 Robotiq 2F-85를 이용한 Peg-in-Hole 조립
 
-## ?? ?? ??
+## 추가 실험 결과
 
-| ?? | ?? ?? | ?? |
+| 실험 | 결과 | 자료 |
 |---|---|---|
-| Step 10 ? ACT? ??? ?? | ?? ???? ACT ?? 2/20, ????? ?? ?? 20/20, ?? ??? ?? ?? 17/20 | [7? ???](experiments/step10/REPORT_step10.pdf) ? [????? ??](experiments/step10/assembly_review.mp4) ? [?? ?? ??](experiments/step10/exposure.mp4) |
-| Step 11 ? ??? ?? ?? | ?? ?? ??? 28 mm?? ?? ? ??? ??? ?? 12.54 mm | [?? ??](experiments/step11/README.md) ? [???](experiments/step11/gripper.png) |
-| Step 12 ? ? Hole ?? ?? | ?? ?? ?? ?? ACT 6/6, ??? ?? 0/6, ?? ?? 5/6 | [?? ??](experiments/step12/README.md) ? [???](experiments/step12/tracking.png) ? [24? ??](experiments/step12/results.csv) |
+| Step 10 · 정책 비교 | ACT 단독 2/20, 손목·삽입 보정 결합 20/20, 같은 보정의 평균 궤적 17/20 | [보고서](experiments/step10/REPORT_step10.pdf) · [성공·실패 영상](experiments/step10/assembly_review.mp4) · [밝기 실험 영상](experiments/step10/exposure.mp4) |
+| Step 11 · 그리퍼 모델 검증 | 원본 링크 모델을 28 mm까지 닫을 때 패드 축방향 이동 12.54 mm | [실험 설계](experiments/step11/README.md) · [그래프](experiments/step11/gripper.png) |
+| Step 12 · 새 Hole 위치 추종 | 초기 영상 기반 소형 ACT 6/6, 반대편 영상 0/6, 선형 회귀 5/6 | [실험 설계](experiments/step12/README.md) · [그래프](experiments/step12/tracking.png) · [24회 기록](experiments/step12/results.csv) |
 
-?? ??? ??? ??? [experiments](experiments)? ??. ?? ????? ?? ??? ???? ??? ????. ?????? ?? ?? ????? RobotLab/submission/peg-in-hole? ???? experiments ??? step10, step11, step12? RobotLab ?? ??? ????. ? ?? README?? ?? ?? ??? ?? ??? ??? ? ??.
-
+[실험 코드와 기록](experiments)은 측정 당시 경로를 사용한다. 재실행하려면 프로젝트를 RobotLab/submission/peg-in-hole에 준비하고 experiments의 step10, step11, step12를 RobotLab 바로 아래에 복사한다. 단계별 README에서 추가 입력과 환경 경로를 확인할 수 있다.
 
 [결과 보고서 PDF](REPORT.pdf) · [파지 보정 성공 영상](step85/videos/improved.mp4) · [삽입 후 실패 영상](step85/videos/failure.mp4) · [시드별 비교표](evidence/paired.csv)
 
@@ -103,3 +102,4 @@ py -3.11 -m venv .dataset
 - robot.py, motion.py, expert.py, cell.py가 로봇, IK, 전문가 동작과 물리 환경을 구성한다. capture.py와 dataset.py는 렌더링과 동기화를 담당한다.
 - step6은 데이터 변환, step7은 [ACT](https://github.com/tonyzhaozh/act) 기반 자체 PyTorch 구현, step8은 기존 정책 추론, step85는 손목 보정과 동일 배치 비교를 담당한다.
 - 로봇 모델 출처는 [Doosan Robotics](https://github.com/DoosanRobotics/doosan-robot2)와 [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie)다. 각 모델의 원본 라이선스와 [torchvision](https://github.com/pytorch/vision) 사전학습 가중치의 이용 조건을 확인한다. 데이터 포맷은 [LeRobot](https://github.com/huggingface/lerobot)을 사용했다.
+
